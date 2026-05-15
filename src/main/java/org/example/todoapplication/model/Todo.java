@@ -15,11 +15,11 @@ public class Todo {
     private Long id;
     private String title;
     private String description;
-    private TaskStatus taskStatus;
+    private TodoStatus todoStatus;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
-    public enum TaskStatus {
+    public enum TodoStatus {
         TODO,
         IN_PROGRESS,
         COMPLETED
