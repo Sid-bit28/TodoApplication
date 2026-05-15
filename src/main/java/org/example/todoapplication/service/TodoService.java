@@ -1,6 +1,7 @@
 package org.example.todoapplication.service;
 
 import lombok.extern.slf4j.Slf4j;
+import org.example.todoapplication.exception.TodoNotFoundException;
 import org.example.todoapplication.model.Todo;
 import org.example.todoapplication.model.Todo.TodoStatus;
 import org.springframework.stereotype.Service;

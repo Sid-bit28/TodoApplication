@@ -9,7 +9,6 @@ import org.example.todoapplication.model.Todo.TodoStatus;
 import org.example.todoapplication.service.TodoService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import org.springframework.scheduling.config.Task;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
